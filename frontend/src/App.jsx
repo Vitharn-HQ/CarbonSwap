@@ -4,7 +4,7 @@ import { Leaf, TrendingUp, Wallet, Globe, ArrowRight, Clock, CheckCircle, Zap } 
 import { LineChart, Line, XAxis, YAxis, CartesianGrid, Tooltip, ResponsiveContainer, AreaChart, Area } from 'recharts'
 import axios from 'axios'
 
-const API_URL = 'http://localhost:8001'
+const API_URL = import.meta.env.VITE_API_URL || 'http://localhost:8001'
 
 function App() {
   const [credits, setCredits] = useState([])
